@@ -1,0 +1,5 @@
+subscription_id     = "ac749618-7a5b-4e63-a342-859f7471829a"
+resource_group_name = "VisualStudioOnline-88F7F8171D9C401FB7A742E7FAB3FD5D"
+location            = "Southeast Asia"
+acr_name            = "registryyy"
+sku                 = "Standard"
